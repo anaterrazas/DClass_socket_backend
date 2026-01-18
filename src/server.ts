@@ -53,7 +53,6 @@ const startServer = async () => {
   try {
     //await sequelize.sync({ force: false });
     //console.log("✅ Base de datos sincronizada");
-
     const PORT = process.env.PORT || 3000;
     server.listen(PORT, () => {
       console.log(`🌐 Servidor iniciado en http://localhost:${PORT}`);

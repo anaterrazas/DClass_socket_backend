@@ -1,8 +1,7 @@
 import fs from 'fs'
 import { GoogleGenerativeAI } from '@google/generative-ai'
 
-const genAI = new GoogleGenerativeAI('AIzaSyC6-rXi__DcLg9s9vVFIX41h0vog25uxsQ')
-console.log(process.env.GEMINI_API_KEY!)
+const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY!)
 function fileToBase64(filePath: string): string {
   const image = fs.readFileSync(filePath)
   return image.toString('base64')
